@@ -2,9 +2,7 @@
 
 Coleção aberta de skills para aplicar inteligência artificial em go-to-market, marketing, vendas e crescimento.
 
-Esta primeira versão foi criada para acompanhar a área de Recursos do site:
-
-https://www.gustavocaetano.com/recursos
+[Gustavo Caetano](https://www.gustavocaetano.com/) reuniu estes cinco roteiros na [área de recursos de IA](https://www.gustavocaetano.com/recursos).
 
 ## Como usar
 
@@ -17,6 +15,12 @@ Cada pasta em `skills/` contém um `SKILL.md` independente. Use a skill como pro
 - `outbound-sequence`: sequência de outbound com segurança comercial.
 - `content-distribution`: distribuição de conteúdo por canal e intenção.
 - `growth-experiments`: desenho de experimentos de crescimento.
+
+## Exemplo de uso com dados fictícios
+
+Uma empresa de software atende clínicas e escolas. Antes de escrever uma campanha, abra [ICP Research](skills/icp-research/SKILL.md) e compare os dois segmentos. Registre as evidências que sustentam cada nota e marque as lacunas. Em seguida, use `value-proposition` para criar uma proposta para o segmento prioritário e `growth-experiments` para definir como testar a hipótese.
+
+Para comparar esses roteiros com outras skills, consulte o [catálogo do Super Agent Skill](https://superagentskill.com/marketplace). A [documentação de instalação](https://superagentskill.com/docs) explica quando usar um arquivo local ou conectar o agente via MCP. Revise as permissões antes de usar dados do CRM.
 
 ## Princípios
 
